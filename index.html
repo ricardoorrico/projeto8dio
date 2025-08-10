@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yu-Gi-Oh! GB Edition</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="game-container">
+        <header class="game-info">
+            <div id="opponent-info" class="player-stats">
+                <span>OPPONENT</span>
+                <span>LP: <span id="opponent-lp">8000</span></span>
+            </div>
+            <div id="game-phase-container">
+                <span id="game-phase">DRAW PHASE</span>
+            </div>
+            <div id="player-info" class="player-stats">
+                <span>PLAYER 1</span>
+                <span>LP: <span id="player-lp">8000</span></span>
+            </div>
+        </header>
+
+        <main id="game-board">
+            <div id="opponent-field" class="player-field">
+                <div class="card-zone spell-trap-zone"></div>
+                <div class="card-zone spell-trap-zone"></div>
+                <div class="card-zone spell-trap-zone"></div>
+                <div class="card-zone monster-zone"></div>
+                <div class="card-zone monster-zone"></div>
+                <div class="card-zone monster-zone"></div>
+            </div>
+
+            <div id="player-field" class="player-field">
+                <div class="card-zone monster-zone"></div>
+                <div class="card-zone monster-zone"></div>
+                <div class="card-zone monster-zone"></div>
+                <div class="card-zone spell-trap-zone"></div>
+                <div class="card-zone spell-trap-zone"></div>
+                <div class="card-zone spell-trap-zone"></div>
+            </div>
+        </main>
+
+        <footer id="player-hand-area">
+            <div id="player-hand" class="hand-container">
+                <div class="loading-message">Carregando deck...</div>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
